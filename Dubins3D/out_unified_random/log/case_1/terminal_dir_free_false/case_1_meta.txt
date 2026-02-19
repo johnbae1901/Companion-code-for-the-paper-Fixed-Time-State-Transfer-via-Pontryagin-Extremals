@@ -1,0 +1,4 @@
+case=1
+N=10
+L_total=10.0000
+formation_mode=vertices_and_edges
